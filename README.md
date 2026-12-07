@@ -16,7 +16,7 @@
 
 ### 🛠️ Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,r,js,html,docker,git,github&perline=7" />
+  <img src="https://skillicons.dev/icons?i=py,r,js,html,docker,postman,git,github&perline=8" />
 </p>
 
 <p align="center">
@@ -33,6 +33,7 @@
   <img src="https://img.shields.io/badge/Power%20Apps-742774?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" />
 </p>
